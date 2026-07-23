@@ -1,0 +1,10 @@
+<h1>{{title}}</h1>
+<br>
+<div class="container">
+  @for(tarea of tareas; track tarea; let i = $index) {
+    <div [class]="tarea.completada ? 'completada' : 'pendiente'">
+      <input type="checkbox" [(ngModel)]="tarea.completada">
+      <span>{{i + 1}} - {{tarea.nombre}}</span>
+    </div>
+  }
+</div>

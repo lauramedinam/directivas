@@ -1,0 +1,8 @@
+<h1>{{title}}</h1>
+<br>
+<div class="container">
+  <textarea [(ngModel)]="texto" [class.excedido]="texto.length > limitemax"
+    placeholder="Escribe tu texto aquí...">
+  </textarea>
+  <p>Caracteres: {{ texto.length }} / {{ limitemax }}</p>
+</div>

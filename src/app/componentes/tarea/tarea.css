@@ -1,0 +1,12 @@
+.completada {
+  color: green;
+  background-color: #d4edda;
+  padding: 5px;
+  margin: 5px;
+}
+.pendiente {
+  color: black;
+  background-color: #f8d7da;
+  padding: 5px;
+  margin: 5px;
+}

@@ -1,0 +1,9 @@
+textarea {
+  width: 10%;
+  height: 30%;
+}
+
+textarea.excedido {
+  background-color: #f75656;    
+  color: #000000;
+}
