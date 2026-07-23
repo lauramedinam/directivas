@@ -1,0 +1,7 @@
+<h1>{{title}}</h1>
+<br>
+<button (click)="EstiloA = !EstiloA">cambiar estilo</button>
+
+<br><br>
+
+<textarea [class]="EstiloA ? 'estilo-uno' : 'estilo-dos'"></textarea>

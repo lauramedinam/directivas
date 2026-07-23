@@ -1,0 +1,11 @@
+<h1>{{title}}</h1>
+<br>
+<button (click)="activado = !activado">Cambiar estilo</button>
+
+<ul>
+  @for (item of elementos; track item) {
+    <li [style.color]="activado ? 'red' : 'black'">
+      {{ item }}
+    </li>
+  }
+</ul>

@@ -9,5 +9,9 @@ import { CommonModule } from '@angular/common';
   styleUrl: './titulo.css',
 })
 export class Titulo {
-  
+  title = 'Ejercicio 3 - Tamaño de titulo';
+  esGrande = false;
+  cambiarTamano() {
+    this.esGrande = !this.esGrande;
+  }
 }

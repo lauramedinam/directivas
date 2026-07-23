@@ -1,0 +1,26 @@
+<h1>{{title}}</h1>
+<br>
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Categoría</th>
+      <th>Precio</th>
+      <th>Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (prod of productos; track prod.nombre) {
+      <tr [class.agotado]="!prod.stock">
+        <td>{{ prod.nombre }}</td>
+        <td>{{ prod.categoria }}</td>
+        <td>{{ prod.precio | currency:'USD' }}</td>
+        <td>
+          <span [class.verde]="prod.stock" [class.rojo]="!prod.stock">
+            {{ prod.stock ? 'Disponible' : 'Agotado' }}
+          </span>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

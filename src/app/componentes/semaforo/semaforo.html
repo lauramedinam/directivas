@@ -1,0 +1,12 @@
+<h1>{{title}}</h1>
+<br>
+<div class="caja-semaforo">
+  <!-- Luz Roja -->
+  <div class="luz" [style.background-color]="estado === 'rojo' ? 'red' : '#333'"></div>
+  
+  <!-- Luz Amarilla -->
+  <div class="luz" [style.background-color]="estado === 'amarillo' ? 'yellow' : '#333'"></div>
+  
+  <!-- Luz Verde -->
+  <div class="luz" [style.background-color]="estado === 'verde' ? 'green' : '#333'"></div>
+</div>

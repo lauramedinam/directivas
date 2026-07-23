@@ -1,0 +1,16 @@
+/* Estilos base (Tema Claro) */
+.contenedor {
+  border: 2px solid black;
+  width: 10%;
+  background-color: #ffffff;
+}
+
+button {
+  background-color: #0284c7;
+}
+/* Estilos para el Tema Oscuro */
+.contenedor.oscuro {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-color: #475569;
+}

@@ -1,0 +1,10 @@
+<h1>{{ title }}</h1>
+<div class="container">
+  <h2 [style.font-size.px]="esGrande ? 48 : 24">
+    Hola
+  </h2>
+  <!-- El evento (click) llama a la función para alternar -->
+  <button (click)="cambiarTamano()">
+    {{ esGrande ? 'Disminuir' : 'Aumentar' }}
+  </button>
+</div>

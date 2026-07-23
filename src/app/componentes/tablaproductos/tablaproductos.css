@@ -1,0 +1,21 @@
+table {
+  width: 50%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+/* Fila cuando un producto no está disponible */
+tr.agotado {
+  background-color: #fef2f2;
+  color: #7f1d1d;
+}
+
+.verde {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.rojo {
+  color: #dc2626;
+  font-weight: bold;
+}

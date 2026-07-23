@@ -1,0 +1,10 @@
+<h1>{{title}}</h1>
+<!-- La clase 'oscuro' se aplica al contenedor cuando esOscuro es true -->
+<div class="contenedor" [class.oscuro]="oscuroA">
+  <h2>{{ oscuroA ? 'Tema Oscuro' : 'Tema Claro' }}</h2>
+
+  <!-- El botón invierte el estado al dar clic -->
+  <button (click)="oscuroA = !oscuroA">
+    Cambiar a {{ oscuroA ? 'Claro' : 'Oscuro' }}
+  </button>
+</div>

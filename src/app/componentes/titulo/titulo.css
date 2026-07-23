@@ -1,0 +1,8 @@
+h2 {
+  transition: font-size 0.3s ease; 
+}
+
+button {
+background-color: green;
+cursor: pointer;
+}
